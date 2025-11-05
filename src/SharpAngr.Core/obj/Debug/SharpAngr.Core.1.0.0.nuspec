@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>SharpAngr.Core</id>
+    <version>1.0.0</version>
+    <authors>SharpAngr Contributors</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <readme>README.md</readme>
+    <projectUrl>https://github.com/sharpangr/sharpangr</projectUrl>
+    <description>A high-performance binary analysis framework for .NET, inspired by the angr binary analysis platform. Provides symbolic execution, control flow analysis, and decompilation capabilities.</description>
+    <releaseNotes>Version 1.0.0:
+      - Initial production release
+      - Full symbolic execution engine
+      - Advanced error handling and recovery
+      - Production monitoring and telemetry
+      - Comprehensive health checks
+      - Performance optimization framework</releaseNotes>
+    <copyright>Copyright © 2025 SharpAngr Contributors</copyright>
+    <tags>binary-analysis symbolic-execution reverse-engineering decompilation security malware-analysis</tags>
+    <repository type="git" url="https://github.com/sharpangr/sharpangr" />
+    <dependencies>
+      <group targetFramework="net10.0">
+        <dependency id="CSEx.API" version="1.0.0" exclude="Build,Analyzers" />
+        <dependency id="CSEx.Core" version="1.0.0" exclude="Build,Analyzers" />
+        <dependency id="CSEx.Guests.AMD64" version="1.0.0" exclude="Build,Analyzers" />
+        <dependency id="CSEx.IR" version="1.0.0" exclude="Build,Analyzers" />
+        <dependency id="CSEx.Lifters.AMD64" version="1.0.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.DependencyInjection" version="9.0.10" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Hosting" version="9.0.10" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Logging" version="9.0.10" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Logging.Abstractions" version="9.0.10" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Logging.Console" version="9.0.10" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Z3" version="4.12.2" exclude="Build,Analyzers" />
+        <dependency id="System.Diagnostics.PerformanceCounter" version="9.0.10" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\user\source\repos\vex\sharpAngr\src\SharpAngr.Core\bin\Debug\net10.0\SharpAngr.Core.dll" target="lib\net10.0\SharpAngr.Core.dll" />
+    <file src="C:\Users\user\source\repos\vex\sharpAngr\src\SharpAngr.Core\bin\Debug\net10.0\SharpAngr.Core.xml" target="lib\net10.0\SharpAngr.Core.xml" />
+    <file src="C:\Users\user\source\repos\vex\sharpAngr\README.md" target="\README.md" />
+  </files>
+</package>

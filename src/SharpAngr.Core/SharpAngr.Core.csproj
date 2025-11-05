@@ -1,0 +1,74 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\CSEx\src\CSEx.Core\CSEx.Core.csproj" />
+    <ProjectReference Include="..\..\CSEx\src\CSEx.IR\CSEx.IR.csproj" />
+    <ProjectReference Include="..\..\CSEx\src\CSEx.API\CSEx.API.csproj" />
+    <ProjectReference Include="..\..\CSEx\src\CSEx.Lifters.AMD64\CSEx.Lifters.AMD64.csproj" />
+    <ProjectReference Include="..\..\CSEx\src\CSEx.Guests.AMD64\CSEx.Guests.AMD64.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Logging" Version="9.0.10" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="9.0.10" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Console" Version="9.0.10" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="9.0.10" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="9.0.10" />
+    <PackageReference Include="Microsoft.Z3" Version="4.12.2" />
+    <PackageReference Include="System.Diagnostics.PerformanceCounter" Version="9.0.10" />
+    <PackageReference Include="System.Text.Json" Version="9.0.10" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    
+    <!-- NuGet Package Properties -->
+    <PackageId>SharpAngr.Core</PackageId>
+    <PackageVersion>1.0.0</PackageVersion>
+    <Authors>SharpAngr Contributors</Authors>
+    <Company>SharpAngr Project</Company>
+    <Product>SharpAngr Binary Analysis Framework</Product>
+    <Description>A high-performance binary analysis framework for .NET, inspired by the angr binary analysis platform. Provides symbolic execution, control flow analysis, and decompilation capabilities.</Description>
+    <Copyright>Copyright © 2025 SharpAngr Contributors</Copyright>
+    <PackageProjectUrl>https://github.com/sharpangr/sharpangr</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/sharpangr/sharpangr</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>binary-analysis;symbolic-execution;reverse-engineering;decompilation;security;malware-analysis</PackageTags>
+    <PackageReleaseNotes>
+      Version 1.0.0:
+      - Initial production release
+      - Full symbolic execution engine
+      - Advanced error handling and recovery
+      - Production monitoring and telemetry
+      - Comprehensive health checks
+      - Performance optimization framework
+    </PackageReleaseNotes>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    
+    <!-- Build Properties -->
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    
+    <!-- Assembly Properties -->
+    <AssemblyTitle>SharpAngr Core Library</AssemblyTitle>
+    <AssemblyDescription>Core binary analysis framework for SharpAngr</AssemblyDescription>
+    <AssemblyConfiguration>Release</AssemblyConfiguration>
+    <AssemblyCompany>SharpAngr Project</AssemblyCompany>
+    <AssemblyProduct>SharpAngr</AssemblyProduct>
+    <AssemblyCopyright>Copyright © 2025 SharpAngr Contributors</AssemblyCopyright>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <InformationalVersion>1.0.0+$(BUILD_BUILDNUMBER)</InformationalVersion>
+  </PropertyGroup>
+
+</Project>
